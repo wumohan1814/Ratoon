@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ratoon Index · 破竹</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="shell bar">
+    <button class="brand" data-go="home" aria-label="Ratoon Index 首页" disabled>
+      <svg width="35" height="35" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#126449"/>
+        <g fill="#fbfffc">
+          <path d="M9 26l1.2-7.6 4.7-.9-1.1 7.6zM10.6 16.6l1.2-8.5 4.7-.8-1.3 8.5z"/>
+          <path d="M16 15C17.6 8.8 22.2 6.1 27 5.5c-1.3 4.8-4.2 8.8-11 9.5ZM9.5 17C6 15 4.4 12 4 8.3c3.6 1.4 6 3.8 5.5 8.7Z"/>
+          <path d="M15.8 17.4c5-1 8.6 2.2 10.6 7.2-5.2-1.1-8.9-2.6-10.6-7.2Z" opacity=".76"/>
+        </g>
+      </svg>
+      <strong>Ratoon <span>Index</span></strong>
+    </button>
+    <nav aria-label="主导航"></nav>
+    <div class="tools"></div>
+  </div>
+</header>
+<main class="shell">
+  <div id="issues"></div>
+  <div id="content">
+    <section class="card startup">
+      <h1>启动 Ratoon Index</h1>
+      <p>直接打开 index.html 无法读取本机项目。请在访达中回到 Ratoon 根目录，双击 <strong>Ratoon Index.command</strong>。</p>
+      <p>使用自动打开的浏览器页面，并保留终端窗口。也可以在 Ratoon 根目录运行 <code>python3 -m ratoon_index</code>。</p>
+      <noscript>请在浏览器中启用 JavaScript 后刷新页面。</noscript>
+    </section>
+  </div>
+</main>
+<footer class="shell"></footer>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<dialog id="picker" aria-labelledby="picker-title"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
